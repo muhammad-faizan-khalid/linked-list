@@ -1,2 +1,3 @@
 # linked-list
-fro programming for dsa lab
+for programming for dsa lab
+while in  3rd semester
